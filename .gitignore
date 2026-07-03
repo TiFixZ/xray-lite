@@ -1,0 +1,11 @@
+/build/
+/dist/
+/native-test/
+/artwork/xray-lite-icon-chroma.png
+*.jks
+*.keystore
+*.properties
+*.p12
+*.pem.key
+local.properties
+signing.properties
